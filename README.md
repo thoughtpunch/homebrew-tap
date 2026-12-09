@@ -12,6 +12,7 @@ brew install solar-monitor
 Or in a single command:
 
 ```bash
+brew install thoughtpunch/tap/murmurs
 brew install thoughtpunch/tap/solar-monitor
 ```
 
@@ -19,6 +20,7 @@ brew install thoughtpunch/tap/solar-monitor
 
 | Formula | Description | Source |
 |---|---|---|
+| `murmurs` | Read-only macOS CLI and MCP server for Apple Voice Memos and on-device transcripts | [thoughtpunch/murmurs](https://github.com/thoughtpunch/murmurs) |
 | `solar-monitor` | Universal home solar & battery monitoring CLI (`solar-monitor`) and MCP server (`solar-monitor-mcp`) | [thoughtpunch/solar-monitor](https://github.com/thoughtpunch/solar-monitor) |
 
 ## Verify Installation
