@@ -1,8 +1,8 @@
 class Postscanmail < Formula
   desc "Unofficial CLI, local OCR archive, and MCP server for PostScan Mail"
   homepage "https://github.com/thoughtpunch/postscanmail-mcp"
-  url "https://github.com/thoughtpunch/postscanmail-mcp/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "842106aff2a45db3599f1e740f2afc6f5777f04abae09d4c93de21ef39595efb"
+  url "https://github.com/thoughtpunch/postscanmail-mcp/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "b26074f8fbff95be680daf8f8f38e115f73441fd5789c24a2b86eacc16ace0d3"
   license "MIT"
   head "https://github.com/thoughtpunch/postscanmail-mcp.git", branch: "main"
 
