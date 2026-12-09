@@ -1,8 +1,8 @@
 class Murmurs < Formula
   desc "Read-only CLI and MCP server for Apple Voice Memos and on-device transcripts"
   homepage "https://github.com/thoughtpunch/murmurs"
-  url "https://github.com/thoughtpunch/murmurs/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "9cb23e42e03086fde5923ef63a93273df6f05ce1fb0d2400b0cd93e8f3d63640"
+  url "https://github.com/thoughtpunch/murmurs/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "49ad77b9cae26f0802bc524221b48f352d1306bc735961334d8688d54ca7397d"
   license "MIT"
   head "https://github.com/thoughtpunch/murmurs.git", branch: "main"
 
