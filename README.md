@@ -22,7 +22,7 @@ brew install thoughtpunch/tap/solar-monitor
 | Formula | Description | Source |
 |---|---|---|
 | `murmurs` | Read-only macOS CLI and MCP server for Apple Voice Memos and on-device transcripts | [thoughtpunch/murmurs](https://github.com/thoughtpunch/murmurs) |
-| `postscanmail` | Unofficial CLI (`psm`), local OCR archive, and MCP server (`postscanmail-mcp`) for PostScan Mail | [thoughtpunch/postscanmail](https://github.com/thoughtpunch/postscanmail) |
+| `postscanmail` | Unofficial CLI (`psm`), local OCR archive, and MCP server (`postscanmail-mcp`) for PostScan Mail | [thoughtpunch/postscanmail-mcp](https://github.com/thoughtpunch/postscanmail-mcp) |
 | `solar-monitor` | Universal home solar & battery monitoring CLI (`solar-monitor`) and MCP server (`solar-monitor-mcp`) | [thoughtpunch/solar-monitor](https://github.com/thoughtpunch/solar-monitor) |
 
 ## Verify Installation
