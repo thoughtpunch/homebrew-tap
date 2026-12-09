@@ -1,8 +1,8 @@
 class SolarMonitor < Formula
   desc "Universal home solar & battery monitoring CLI and MCP server"
   homepage "https://github.com/thoughtpunch/solar-monitor"
-  url "https://github.com/thoughtpunch/solar-monitor/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "5339872aa524efce19bcf81a9faa8a6ffb5af4cf9cad2e6a780288e7dc80ca99"
+  url "https://github.com/thoughtpunch/solar-monitor/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "9d26afd230258bcf564eb4e7d577163852a19ac84a982203be075a6dc5cc47f4"
   license "MIT"
   head "https://github.com/thoughtpunch/solar-monitor.git", branch: "main"
 
