@@ -1,8 +1,8 @@
 class KillClaude < Formula
   desc "Migrate Claude/Anthropic configs to AGENTS.md and enforce CI/hook bans"
   homepage "https://github.com/thoughtpunch/kill-claude"
-  url "https://files.pythonhosted.org/packages/98/a1/027baa9366f570128532de333e5ffab7da79fc683c62b668e1ec164d98c4/kill_claude-0.5.0.tar.gz"
-  sha256 "74581503d95dfaa4621d26b40e33af51dabd86b21c4b575d6ba9adee8999c6b8"
+  url "https://files.pythonhosted.org/packages/e0/22/125f41bf9169edebffbbb52a3b2cb89047496fa4ece79e29b6e79c106d0e/kill_claude-0.5.1.tar.gz"
+  sha256 "dc901e859cee4221d4fd0c321dc09d3be52bbcde767b1b49453afda3c01b40ea"
   license "MIT"
   head "https://github.com/thoughtpunch/kill-claude.git", branch: "main"
 
